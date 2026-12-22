@@ -8,7 +8,14 @@ oder Laptop aus, die Teilnehmenden sehen auf einem anderen Gerät (Tablet, Lapto
 Beamer) einen Patientenmonitor mit laufender EKG-Kurve. Alles, was man braucht,
 ist ein Browser.
 
-Öffentliche URL: https://ekg.drk-barmbek.de/
+**[Jetzt ausprobieren: ekg.drk-barmbek.de](https://ekg.drk-barmbek.de/)** – ohne Anmeldung und ohne
+Installation.
+
+> **In English:** a web-based ECG and defibrillator simulator for resuscitation training. Real
+> training devices cost thousands of euros, and many volunteer groups cannot afford them. Here, the
+> instructor changes the heart rhythm on a phone, and the trainees see it live on a tablet that works
+> as the patient monitor. All they need is a browser. Built with Next.js, TypeScript, Canvas and
+> server-sent events. The user interface is in German.
 
 ![Monitor-Ansicht der Teilnehmenden mit EKG, Pulsoxymetrie und Defi-Bedienung](docs/screenshots/monitor.png)
 
