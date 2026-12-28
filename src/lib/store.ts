@@ -3,8 +3,7 @@ import { INITIAL_STATE, type SessionState } from "./session-state";
 
 // What a subscribed client (monitor or admin) receives over its stream.
 export type SessionEvent =
-  | { type: "state"; state: SessionState }
-  | { type: "ended" };
+  { type: "state"; state: SessionState } | { type: "ended" };
 
 export type Subscriber = (event: SessionEvent) => void;
 
